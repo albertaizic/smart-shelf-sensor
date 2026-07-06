@@ -45,6 +45,18 @@ The VL53L1X is very sensitive to movement, angle, and small disturbances. A simp
 
 The OLED shows the span of the recent readings, so you can see if the sensor is stable before saving a measurement. The sensor should be placed on a stable support for reliable measurements.
 
+## Building
+
+This project uses PlatformIO for building. Install PlatformIO (via VS Code extension or CLI) and run:
+
+```bash
+pio run          # Build
+pio run -t upload # Upload to ESP32
+pio device monitor # Open serial monitor
+```
+
+Libraries are automatically installed via `platformio.ini`.
+
 ## Photos
 
 ### Circuit Build
