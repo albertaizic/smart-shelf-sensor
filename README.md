@@ -45,6 +45,26 @@ The VL53L1X is very sensitive to movement, angle, and small disturbances. A simp
 
 The OLED shows the span of the recent readings, so you can see if the sensor is stable before saving a measurement. The sensor should be placed on a stable support for reliable measurements.
 
+## Photos
+
+### Circuit Build
+
+![Circuit view 1](images/circuit_1.jpeg)
+
+![Circuit view 2](images/circuit_2.jpeg)
+
+![Circuit view 3](images/circuit_3.jpeg)
+
+### OLED Display
+
+Stable reading (span < 35mm):
+
+![Stable reading](images/screen_stable_text.jpeg)
+
+Waiting for stable reading:
+
+![Wait stable](images/screen_wait_stable.jpeg)
+
 ## Firmware logic
 
 The firmware keeps a small buffer of recent distance readings, uses a median-style filtered value, and calculates the span between the minimum and maximum recent values. A measurement is only accepted when the reading is inside the expected range and stable enough.
